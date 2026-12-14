@@ -13,18 +13,20 @@
 
 ## 首次安装
 
-这是公开仓库，无需提交 GitHub 用户名、接受私有仓库邀请或提供密码与令牌。将下面整段指令发送给 Codex：
+这是公开仓库，无需提交 GitHub 用户名、接受私有仓库邀请或提供密码与令牌。将下面整段指令发送给你使用的 AI Agent：
 
 ```text
 请从 https://github.com/defway888-design/kuajing-wulaoshi-amc-audience-reach-penetration-dashboard 安装跨境吴老师 AMC 目标人群触达率看板 Skill，并告诉我如何启动。
 ```
+
+若当前平台不支持原生 Skill 安装，可将仓库完整文件载入该平台的项目规则、知识库或文件上下文；执行时须能读取 `SKILL.md` 及其引用资源，并具备本 Skill 要求的数据接口或工具。
 
 若当前会话尚未识别新安装的 Skill，按客户端提示刷新或重新打开会话。
 
 ## 启动方式
 
 ```text
-使用 $kuajing-wulaoshi-amc-audience-reach-penetration-dashboard 生成看板。请先让我上传 Reach penetration within target audience Case 导出的 CSV；隔离问题数据后，用有效人群生成看板，并交付问题数据记录。
+使用跨境吴老师 AMC 目标人群触达率看板 Skill 生成看板。请先让我上传 Reach penetration within target audience Case 导出的 CSV；隔离问题数据后，用有效人群生成看板，并交付问题数据记录。
 ```
 
 若启动消息已附 CSV，Skill 会直接核验该文件，不要求重复上传。
